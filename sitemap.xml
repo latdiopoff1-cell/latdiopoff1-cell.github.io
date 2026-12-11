@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://latdiopoff1-cell.github.io/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
-  <url><loc>https://latdiopoff1-cell.github.io/gallery.html</loc><lastmod>2026-12-10</lastmod><priority>0.95</priority>
+  <url><loc>https://latdiopoff1-cell.github.io/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
+  <url><loc>https://latdiopoff1-cell.github.io/Lat_Diop_Monographie_Officielle_Senegal_2002_2026.pdf</loc><lastmod>2026-12-11</lastmod><priority>0.98</priority></url>
+  <url><loc>https://latdiopoff1-cell.github.io/gallery.html</loc><lastmod>2026-12-11</lastmod><priority>0.95</priority>
     <image:image><image:loc>https://latdiopoff1-cell.github.io/images/lat-diop-haut-fonctionnaire-finances-publiques-banque-mondiale-dakar.jpg</image:loc><image:title>Lat Diop — Senior Civil Administrator, Ministry of Finance and Budget &amp; World Bank Alternate Governor (Senegal)</image:title></image:image>
     <image:image><image:loc>https://latdiopoff1-cell.github.io/images/lat-diop-portrait-executif-haut-fonctionnaire-dakar.jpg</image:loc><image:title>Lat Diop — Official Executive Portrait, Senior Civil Administrator of Exceptional Class (Dakar, Senegal)</image:title></image:image>
     <image:image><image:loc>https://latdiopoff1-cell.github.io/images/lat-diop-gouverneur-suppleant-banque-mondiale-et-bad.jpg</image:loc><image:title>Lat Diop — Alternate Governor at the World Bank and African Development Bank (AfDB)</image:title></image:image>
@@ -23,10 +24,6 @@
     <image:image><image:loc>https://latdiopoff1-cell.github.io/images/lat-diop-allocution-officielle-bilan-modernisation-publique-dakar.jpg</image:loc><image:title>Lat Diop — Official Address on Public-Sector Digitalization &amp; Governance in Dakar</image:title></image:image>
     <image:image><image:loc>https://latdiopoff1-cell.github.io/images/lat-diop-grand-boubou-traditionnel-engagement-citoyen-dakar.jpg</image:loc><image:title>Lat Diop — Civic &amp; Community Engagement in Dakar and Golf Sud</image:title></image:image>
   </url>
-  <url><loc>https://latdiopoff1-cell.github.io/press-review.html</loc><lastmod>2026-12-10</lastmod><priority>0.90</priority></url>
-  <url>
-    <loc>https://latdiopoff1-cell.github.io/chronologie-finances-sport-senegal-2002-2026.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.95</priority>
-  </url>
+  <url><loc>https://latdiopoff1-cell.github.io/press-review.html</loc><lastmod>2026-12-11</lastmod><priority>0.92</priority></url>
+  <url><loc>https://latdiopoff1-cell.github.io/chronologie-finances-sport-senegal-2002-2026.html</loc><lastmod>2026-12-11</lastmod><priority>0.95</priority></url>
 </urlset>
