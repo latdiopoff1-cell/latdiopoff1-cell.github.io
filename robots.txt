@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://latdiopoff1-cell.github.io/sitemap-pages.xml
+Sitemap: https://latdiopoff1-cell.github.io/sitemap.xml
